@@ -76,6 +76,8 @@ How to mitigate injection attacks.
 2. Use CSP
 3. Use secure frameworks (React, Angular)
 
+Insecure Design
+
 
 
 
